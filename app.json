@@ -1,22 +1,30 @@
 {
   "expo": {
-    "name": "calculadoraInvestimentos",
-    "slug": "calculadoraInvestimentos",
+    "name": "PatrimoniOS",
+    "slug": "patrimonios",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "scheme": "patrimonios",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.david.patrimonios",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#07111f",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
